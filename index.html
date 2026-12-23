@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlashRecall — Active Recall & Flashcard Platform</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">⚡ FlashRecall</div>
+    <nav>
+      <button onclick="showSection('dashboard')" class="nav-btn active">Dashboard</button>
+      <button onclick="showSection('study')" class="nav-btn">Study</button>
+      <button onclick="showSection('create')" class="nav-btn">Create Deck</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Dashboard Section -->
+    <section id="dashboard" class="section active">
+      <h1>Welcome back! 👋</h1>
+      <p class="subtitle">Track your spaced repetition streak and review due cards.</p>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-value" id="streak-count">12 Days</span>
+          <span class="stat-label">Study Streak</span>
+        </div>
+        <div class="stat-card highlight">
+          <span class="stat-value" id="due-count">0 Cards</span>
+          <span class="stat-label">Due Today</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value" id="deck-count">0 Decks</span>
+          <span class="stat-label">Total Decks</span>
+        </div>
+      </div>
+
+      <h2>Your Decks</h2>
+      <div id="deck-list" class="deck-grid"></div>
+    </section>
+
+    <!-- Study Section -->
+    <section id="study" class="section">
+      <div class="study-header">
+        <h2 id="study-deck-title">Study Mode</h2>
+        <span id="card-progress">Card 0 of 0</span>
+      </div>
+
+      <div class="flashcard" id="flashcard">
+        <div class="card-badge" id="card-side-label">FRONT</div>
+        <p id="card-text">Select a deck from the Dashboard to start studying.</p>
+      </div>
+
+      <button id="show-answer-btn" class="btn-primary" onclick="flipCard()">Show Answer</button>
+
+      <div id="rating-buttons" class="rating-row hidden">
+        <button class="btn-rate again" onclick="rateCard('Again')">Again</button>
+        <button class="btn-rate hard" onclick="rateCard('Hard')">Hard</button>
+        <button class="btn-rate good" onclick="rateCard('Good')">Good</button>
+        <button class="btn-rate easy" onclick="rateCard('Easy')">Easy</button>
+      </div>
+    </section>
+
+    <!-- Create Deck / Card Section -->
+    <section id="create" class="section">
+      <h2>Create New Deck</h2>
+      <form id="deck-form" class="card-form">
+        <label for="deck-title">Deck Title</label>
+        <input type="text" id="deck-title" placeholder="e.g., SE-402 Midterm Review" required />
+
+        <label for="card-front">Card Front (Question)</label>
+        <textarea id="card-front" rows="3" placeholder="Enter question or prompt..." required></textarea>
+
+        <label for="card-back">Card Back (Answer)</label>
+        <textarea id="card-back" rows="3" placeholder="Enter answer or explanation..." required></textarea>
+
+        <button type="submit" class="btn-primary">Add Card to Deck</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
