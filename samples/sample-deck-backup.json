@@ -1,0 +1,46 @@
+{
+  "decks": [
+    {
+      "id": "deck-se-scrum-01",
+      "name": "Software Engineering — Scrum & Agile",
+      "cards": [
+        {
+          "id": "card-01",
+          "front": "What is the purpose of a Sprint Backlog?",
+          "back": "The set of Product Backlog items selected for the Sprint plus a plan for delivering the increment.",
+          "bucket": "mastered"
+        },
+        {
+          "id": "card-02",
+          "front": "What is the difference between a user story and an acceptance criterion?",
+          "back": "A user story states who wants what and why; acceptance criteria define testable conditions for Done.",
+          "bucket": "learning"
+        },
+        {
+          "id": "card-03",
+          "front": "Why use active recall instead of re-reading notes?",
+          "back": "Retrieving information from memory strengthens neural pathways and exposes knowledge gaps earlier.",
+          "bucket": "unseen"
+        }
+      ]
+    },
+    {
+      "id": "deck-web-storage-02",
+      "name": "Web Dev — DOM & localStorage",
+      "cards": [
+        {
+          "id": "card-04",
+          "front": "How do you store an object in localStorage?",
+          "back": "Serialize it with JSON.stringify(data) before calling localStorage.setItem(key, value).",
+          "bucket": "mastered"
+        },
+        {
+          "id": "card-05",
+          "front": "Which CSS properties create a 3D card flip?",
+          "back": "perspective on the parent, transform-style: preserve-3d on the card, and backface-visibility: hidden on faces.",
+          "bucket": "learning"
+        }
+      ]
+    }
+  ]
+}
